@@ -1,0 +1,48 @@
+body {background-color:#E0D69D;}
+
+h1{color:#9F79E0;}
+
+h2{color:#E19E34;}
+
+.texto {font-size: 16px;}
+
+h1{Font-family:Helvetica;}
+
+h2{Font-family:Helvetica;}
+
+.texto {text-align:justify;}
+
+.texto {line-height: 1.5;}
+
+#paginas {list-style-type: none;
+margin: 0;
+padding: 0;
+overflow: hidden;
+}
+
+.links {float: left;}
+
+.links {display: block;
+padding: 8px;
+background-color: gray;}
+
+div button{background-color: gray;
+width: 80px;
+height: 30px;}
+
+#Zeus{color:Yellow}
+#Hades{color:Crimson}
+#Poseidon{color:Blue}
+#Demeter{color:#23E01F}
+#Apolo{color:Orange}
+
+#Zeus:hover{background-color: Gold;
+color: black}
+#Hades:hover{background-color: Crimson;
+color: black}
+#Poseidon:hover{background-color: Blue;
+color: black}
+#Demeter:hover{background-color: #23E01F;
+color: black}
+#Apolo:hover{background-color: Orange;
+color: black}
